@@ -1,7 +1,7 @@
-let studentName = "Janin Bittner"; // This code defines student name as my name
-let age = 16; // This code defines age as my age
-let gradeSection = "Grade 11-Onyx"; // This code defines favorite subject as math
-let favoriteSubject = "Computer Programming "; // This code defines grade and section as the one I'm in
+let studentName = "Janin Bittner";
+let age = 16;
+let gradeSection = "Grade 11-Onyx";
+let favoriteSubject = "Computer Programming";
 
 console.log("Student Name: " + studentName);
 console.log("Age: " + age);
